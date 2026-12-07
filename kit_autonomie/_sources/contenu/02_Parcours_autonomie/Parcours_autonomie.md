@@ -33,7 +33,8 @@ Le code, lui, est à la racine du dépôt.
 2. **Lire** : la section du support consolidé (l'idée, le code, ce qu'on observe, les pièges).
 3. **Exécuter** : le notebook, cellule par cellule, puis l'étape de construction correspondante.
 4. **Refaire** : l'exercice **sans** ouvrir le corrigé (`exercices/enonces/`). Bloqué plus de 20 minutes : la
-   fiche 🔎 de l'annexe des slides, puis seulement le corrigé (`exercices/corriges/`).
+   fiche 🔎 de l'annexe des slides, puis le corrigé commenté (`exercices/corriges/CORRIGES_COMMENTES.md`), et
+   seulement ensuite le notebook corrigé (`exercices/corriges/`).
 5. **Comparer** les étapes de construction : dans VS Code, clic droit sur l'étape 3 › *Select for Compare*, puis sur
    l'étape 4 › *Compare with Selected*. Les ajouts sont marqués `# ═══ NOUVEAU (étape N)`.
 6. **Observer** : la trace dans Langfuse à chaque lancement. Le dessin, l'exécution et la trace racontent la

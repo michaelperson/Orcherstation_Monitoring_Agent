@@ -7,7 +7,8 @@ Formation BStorm : LangGraph + Langfuse, stack 100 % locale (vLLM sur le GPU de 
 Ouvrez `COMMENCEZ_ICI.html` (ou `kit_autonomie/00_COMMENCEZ_ICI.html`) : installation chez vous, parcours sur
 6 semaines, support consolidé de toute la matière (dont un cours complet sur MCP), guide interactif pour construire
 votre propre projet de A à Z, guide pour travailler avec Claude, ressources vérifiées. Les corrigés des exercices
-sont dans `exercices/corriges/`.
+sont dans `exercices/corriges/`, avec un corrigé commenté (`exercices/corriges/CORRIGES_COMMENTES.md`) : ce qui
+était attendu, les erreurs fréquentes et ce qu'il faut retenir.
 
 ## Chapitre 0 (hors des 4 jours) : comprendre la stack
 
